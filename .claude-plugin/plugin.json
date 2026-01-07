@@ -1,0 +1,11 @@
+{
+  "name": "omarchy-skill",
+  "description": "Skill for managing Omarchy Linux systems - a beautiful Arch Linux distribution with Hyprland",
+  "version": "1.0.0",
+  "author": {
+    "name": "kicky"
+  },
+  "homepage": "https://omarchy.org",
+  "license": "MIT",
+  "keywords": ["omarchy", "hyprland", "arch-linux", "wayland", "desktop", "linux", "waybar", "walker"]
+}
